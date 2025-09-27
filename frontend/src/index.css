@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@import "mapbox-gl/dist/mapbox-gl.css";
+
+@theme {
+  --color-Primary: #1e3a8a;
+  --color-secondary: #3b82f6;
+  --color-tertiary: #60a5fa;
+  --color-traffic-green: #10b981;
+  --color-traffic-yellow: #f59e0b;
+  --color-traffic-red: #ef4444;
+  --color-traffic-critical: #8b5cf6;
+  --color-bg-darkGray: #1f2937;
+  --color-bg-mediumGray: #374151;
+  --color-bg-lightGray: #f3f4f6;
+  --color-chart-indigo: #6366f1;
+  --color-chart-cyan: #06b6d4;
+}
