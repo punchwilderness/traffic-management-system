@@ -49,8 +49,8 @@ function SideMenu() {
             className={`cursor-pointer px-3 py-2 rounded-lg transition-colors duration-200 
               ${
                 active === item.name
-                  ? "bg-secondary text-white font-semibold"
-                  : "hover:bg-bg-mediumGray hover:text-tertiary"
+                  ? "bg-Primary text-white font-semibold"
+                  : "hover:bg-bg-mediumGray hover:text-Primary"
               }`}
           >
             {item.name}

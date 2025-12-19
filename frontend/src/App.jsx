@@ -10,7 +10,7 @@ export default function App() {
   return (
     <div className="h-screen w-screen flex flex-col">
       <Navbar />
-      <div className="flex flex-1 overflow-hidden">
+      <div className="flex flex-1 overflow-hidden bg-bg-lightGray">
         <div className="w-64 shrink-0">
           <SideMenu />
         </div>

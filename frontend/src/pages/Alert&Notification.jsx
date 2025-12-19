@@ -269,7 +269,7 @@ function AlertNotification() {
       {alerts.map((alert) => (
         <div
           key={alert.id}
-          className="mb-2 rounded-lg bg-white shadow-lg hover:bg-gray-50 transition cursor-pointer bg-gradient-to-r from-Primary to-secondary"
+          className="mb-2 rounded-lg bg-white shadow-lg hover:bg-gray-50 transition cursor-pointer bg-gradient-to-r from-bg-mediumGray to-bg-lightGray"
         >
           {/* Header Row */}
           <div
@@ -296,7 +296,7 @@ function AlertNotification() {
                 activeId === alert.id ? "rotate-180" : "rotate-0"
               }`}
             >
-              <ChevronDown size={24} />
+              <ChevronDown size={24} color="#000000" />
             </div>
           </div>
 

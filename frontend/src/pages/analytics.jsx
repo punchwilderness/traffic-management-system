@@ -259,27 +259,27 @@ function AnalyticsPanel() {
 
       {/* Summary Cards */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
-        <div className="bg-white p-4 rounded-lg shadow">
-          <h3 className="text-gray-500 text-sm">Total Vehicles</h3>
-          <p className="text-2xl font-bold">
+        <div className="bg-white p-4 rounded-lg shadow border-bg-mediumGray">
+          <h3 className="text-bg-mediumGray text-sm">Total Vehicles</h3>
+          <p className="text-2xl font-bold text-Primary">
             {trafficData[timeRange].totalVehicles.toLocaleString()}
           </p>
         </div>
-        <div className="bg-white p-4 rounded-lg shadow">
-          <h3 className="text-gray-500 text-sm">Avg Speed</h3>
-          <p className="text-2xl font-bold">
+        <div className="bg-white p-4 rounded-lg shadow border-bg-mediumGray">
+          <h3 className="text-bg-mediumGray text-sm">Avg Speed</h3>
+          <p className="text-2xl font-bold text-Primary">
             {trafficData[timeRange].avgSpeed} km/h
           </p>
         </div>
-        <div className="bg-white p-4 rounded-lg shadow">
-          <h3 className="text-gray-500 text-sm">Congestion Level</h3>
-          <p className="text-2xl font-bold">
+        <div className="bg-white p-4 rounded-lg shadow border-bg-mediumGray">
+          <h3 className="text-bg-mediumGray text-sm">Congestion Level</h3>
+          <p className="text-2xl font-bold text-Primary">
             {trafficData[timeRange].congestionLevel}
           </p>
         </div>
-        <div className="bg-white p-4 rounded-lg shadow">
-          <h3 className="text-gray-500 text-sm">Peak Hour</h3>
-          <p className="text-2xl font-bold">
+        <div className="bg-white p-4 rounded-lg shadow border-bg-mediumGray">
+          <h3 className="text-bg-mediumGray text-sm">Peak Hour</h3>
+          <p className="text-2xl font-bold text-Primary">
             {trafficData[timeRange].peakHour}
           </p>
         </div>
@@ -320,10 +320,10 @@ function AnalyticsPanel() {
                     <span
                       className={`px-2 py-1 rounded-full text-xs ${
                         junction.efficiency > 90
-                          ? "bg-green-100 text-traffic-green"
+                          ? "bg-traffic-green/20 text-traffic-green"
                           : junction.efficiency > 80
-                          ? "bg-yellow-100 text-traffic-yellow"
-                          : "bg-red-100 text-traffic-red"
+                          ? "bg-traffic-yellow/20 text-traffic-yellow"
+                          : "bg-traffic-red/20 text-traffic-red"
                       }`}
                     >
                       {junction.efficiency > 90

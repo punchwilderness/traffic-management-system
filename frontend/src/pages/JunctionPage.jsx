@@ -30,8 +30,10 @@ export default function JunctionPage() {
   }, [id]);
 
   return (
-    <div className="h-[calc(100vh-60px)] p-6 overflow-y-auto flex flex-col">
-      <h2 className="text-xl font-semibold mb-4">Junction {id}</h2>
+    <div className="h-[calc(100vh-60px)] p-6 overflow-y-auto flex flex-col bg-bg-lightGray">
+      <h2 className="text-xl font-semibold mb-4 text-tertiary">
+        Junction {id}
+      </h2>
 
       {/* Expanded Grid Container */}
       <div className="flex-1 grid grid-cols-2 gap-4">

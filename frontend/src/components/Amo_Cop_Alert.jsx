@@ -40,11 +40,11 @@ const alerts = [
 
 function Amo_Cop_Alert() {
   return (
-    <div className="mt-3.5 bg-bg-darkGray p-3 rounded-xl shadow-md">
+    <div className="mt-3.5 bg-bg-mediumGray/10 p-3 rounded-xl shadow-md border border-traffic-yellow">
       {alerts.map((alert) => (
         <div
           key={alert.id}
-          className="flex items-center gap-3 p-2 mb-2 rounded-lg bg-bg-mediumGray shadow-sm"
+          className="flex items-center gap-3 p-2 mb-2 rounded-lg shadow-sm"
         >
           <div className="text-traffic-red">
             {alert.type === "Ambulance" ? (
@@ -54,8 +54,8 @@ function Amo_Cop_Alert() {
             )}
           </div>
           <div>
-            <div className="font-semibold text-white">{alert.place}</div>
-            <div className="text-xs text-bg-lightGray">
+            <div className="font-semibold text-bg-darkGray">{alert.place}</div>
+            <div className="text-xs text-bg-mediumGray">
               {new Date(alert.timestamp).toLocaleString()}
             </div>
           </div>

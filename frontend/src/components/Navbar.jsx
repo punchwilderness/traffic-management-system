@@ -7,7 +7,7 @@ export default function Navbar() {
     navigate(`/`);
   };
   return (
-    <nav className="bg-bg-darkGray text-white p-4 shadow-md cursor-pointer">
+    <nav className="bg-Primary text-white p-4 shadow-md cursor-pointer">
       <div className="text-xl font-bold" onClick={handleLogoClick}>
         Traffic Intello
       </div>

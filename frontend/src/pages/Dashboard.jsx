@@ -4,7 +4,7 @@ import HeatMap from "../components/HeatMap";
 
 function Dashboard() {
   return (
-    <div className="flex flex-row flex-wrap gap-3">
+    <div className="flex flex-row flex-wrap gap-3 bg-bg-lightGray min-h-screen p-4">
       <div className="flex-1/2">
         <LiveMap />
       </div>
